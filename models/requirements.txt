@@ -1,0 +1,17 @@
+Flask
+gunicorn
+tensorflow-cpu==2.16.1
+scikit-learn
+numpy
+pillow
+cv2
+os
+numpy
+albumentations
+tqdm
+json
+logging
+joblib
+warnings
+xgboost
+imblearn
